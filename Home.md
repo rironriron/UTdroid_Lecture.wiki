@@ -5,13 +5,19 @@
 ##### Androidとは
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/About-Android-OS)
 
+##### 環境構築
+* [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Setup-for-Android-Dev.)
+
+##### Android Studioのショートカットキー
+* 作成中
+
 ##### 画面レイアウトの基礎
 * 作成中
 
-## 実習
+##### Google PLAYへのアプリ登録
+* 作成中
 
-##### 環境構築
-* [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Setup-for-Android-Dev.)
+## 実習
 
 ##### 画面UI
 * [サンプルコード](https://github.com/rironriron/UTdroid_UI)
