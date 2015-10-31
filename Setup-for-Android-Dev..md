@@ -1,0 +1,208 @@
+# Android開発環境の構築
+
+---
+
+## 推奨環境
+### OS
+* Windows 8/7/Vista
+* Mac OS 10.9/10.8.5
+* Ubuntu 14.04
+ * この資料は初学者向けなので、Linuxを使うような上級ユーザのサポートはしません。
+
+### ハードウェア
+* ハードディスクの空き容量：1.5GB以上
+* メモリ：4GB以上
+* 画面解像度：1280x800以上
+
+### 備考
+* 詳細は[System Requirements - Android Developers](http://developer.android.com/sdk/index.html#Requirements)を参照
+* 開発用PCはMacがオススメ
+ * Windowsは**ドライバ周りが面倒**なので（特にWindows 8）
+
+---
+
+## JDK（Java Development Kit）のインストール
+* **ファイルサイズが大きいため「Androidゼミ」の講義ではUSBメモリで配布します**
+* [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)からダウンロード
+* JDKとJREの違いに注意
+ * JDKはJavaアプリを開発するためのもの
+ * JREはJavaアプリを実行するためのもの
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-01.png)
+[OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)を開いて、JDKの[DOWNLOAD]ボタンをクリック。
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-02.png)
+* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2015年10月現在は8u65）
+ * 32ビット版Windows → Windows x86
+ * 64ビット版Windows → Windows x64
+ * Mac OS → Mac OS X x64
+* ダウンロードしたインストーラ（Windowsならjdk-????.exe、Macならjdk-????.dmg）を開いて、JDKをインストールする
+* 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
+
+---
+
+## Android Studioのインストール
+* **ファイルサイズが大きいため「Androidゼミ」の講義ではUSBメモリで配布します**
+* [Android DevelopersのWebサイト](http://developer.android.com/sdk/)からダウンロード
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-03.png)
+* OSは自動判定されるので、[DOWNLOAD ANDROID STUDIO]をクリックするだけでOK
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-04.png)
+* 利用規約に同意（I have read and agree with the above terms and conditionsにチェック）して、ダウンロード
+* ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、JDKをインストールする
+* 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
+* 途中で、上記のセキュリティ警告が表示された場合は、[アクセスを許可する]を選択
+* インストール完了まで20〜30分かかるので、[Android OSの紹介記事](./About-Android-OS)でも読みながら気長に待つ
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-06.png)
+この画面が表示されたら、セットアップは完了
+
+---
+
+## Android端末の接続準備
+
+* USBデバッグ機能を有効にする
+ * 設定アプリ →「開発者向けオプション」→「USBデバッグ」にチェック
+  * Android 4.1以降の端末で「開発者向けオプション」が見当たらない場合は、「端末情報」→「ビルド番号」を7連打する
+
+* ドライバの自動インストールが失敗した場合（Windowsのみ）
+ * セットアップ完了の画面で、「Configure」→「SDK Manager」を選択
+ * 「SDK Tools」のタブを開いて、「Google USB Driver」にチェックを付けて[Apply]ボタンをクリック
+ * インストールが完了したら、デバイスマネージャーを開く
+ * Android端末の名前が表示されているのを探して右クリック
+ * 「ドライバーソフトウェアの更新」
+ * 「コンピュータを参照してドライバーソフトウェアを検索」
+ * 以下のディレクトリを指定
+ * C:¥Users¥(ユーザ名)¥AppData¥Local¥Android¥sdk¥extras¥google¥usb_driver
+
+ * ドライバが見つからない旨が表示される場合は、[このWebサイト](http://rhp.ninja-x.jp/android/adb.html)を参照
+
+* Android側の受け入れ準備（Android 4.2以降のみ）
+ * USB接続すると「USBデバッグを許可しますか?」というダイアログが表示されるので、[OK]ボタンをタップ
+ * 「常に許可する」にチェックを付けることで、次回以降はスキップが可能
+
+---
+
+## サンプルプログラムを動かしてみよう
+
+* どんなプラットフォームでも、サンプルプログラムといえば「Hello World」
+ * Android Studioの場合、プロジェクトを新規作成すると、画面に「Hello World」と表示するアプリが自動生成される
+
+* ここで注目すべきポイントは以下の2点
+ * プロジェクト内の各種ファイルが、どのような役割を持っているか
+ * プロジェクト内の各種ファイルが、どのようにリンクしているか
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-06.png)
+* プロジェクトを新規作成するには、「Start a new Android Studio project」を選択
+ * 他のプロジェクトを開いている場合には、上部メニュー →「File」→「New」→「New Project」
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-07.png)
+* これから作成するアプリの情報を入力する
+ * Application name：アプリ名
+ * Company Domain：自分（が所属する組織）が保有するドメイン名。東京大学なら"u-tokyo.ac.jp"
+ * Package name：アプリを一意に特定するための識別子。Google PLAY上では重複が許されないので、ドメインを逆順にして含めるのが慣例
+ * Project location：ソースコードの保存場所。デフォルトのままで良い
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-08.png)
+* ターゲットとするデバイス種別、OSバージョンを指定する
+ * スマホ・タブレット向けアプリなら「Phone and Tablet」
+ * OSバージョンは「Android 4.0」以降でOK（2015年10月現在のシェア94%）
+ * 「Help me choose」のリンクから、OSバージョン毎のシェアを確認できる
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-09.png)
+* 画面構成の雛形を選択する
+ * ひとまず「Blank Activity」を選択
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-10.png)
+* 画面を定義するプログラムを記述するファイルの名前を指定する
+ * さしあたりは、デフォルトのままでOK
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-11.png)
+* Android Studioのメイン画面が起動すると、Tipsが表示される
+ * 次回以降、見たくないのであれば、「Show Tips on Startup」のチェックを外してから[Close]
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-12.png)
+* Android Studioのメイン画面
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-13.png)
+* しばらくすると、作成したプロジェクトが読み込まれる
+ * 左にディレクトリ構造、中央にソースコード、下にデバッグツールが見える
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-14.png)
+* アプリを実機に送り込んで実行するには、上部メニュー →「Run」→「Run 'app'」を選択
+
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-15.png)
+* このダイアログで、インストール先の端末を選択する
+ * もし、USBケーブルで接続した端末が表示されない場合は、セットアップがうまく行っていない
+
+---
+
+## サンプルプログラムのファイル構成
+### 大まかなディレクトリ構造
+
+* manifest
+* 　　AndroidManifest.xml　　… **プロパティ情報**
+* java
+* 　　com.example.myapp
+* 　　　　MainActivity.java　　… **ロジックの定義**
+* res
+* 　　drawable
+* 　　　　(空)　　　　　　　…　**画像素材**
+* 　　layout
+* 　　　　activity_main.xml　　… **レイアウトの定義**
+* 　　menu
+* 　　　　menu_main.xml　　… **メニューの定義**
+* 　　mipmap
+* 　　　　ic_launcher.png　　… **アイコン画像**
+* 　　value
+* 　　　　colors.xml　　　… **色の定義**
+* 　　　　dimens.xml　　… **寸法の定義**
+* 　　　　strings.xml　　… **文字列の定義**
+* 　　　　styles.xml　　… **スタイルの定義**
+
+### ファイル間の参照関係（リンク）
+
+#### AndroidManifest.xml
+* ```android:name=".MainActivity"``` で、エントリーポイントを指定（MainActivity.java）
+* ```android:label="@string/app_name"``` でアプリの表示名を指定（strings.xmlのapp_nameという項目）
+```
+<activity
+    android:name=".MainActivity"
+    android:label="@string/app_name"
+    android:screenOrientation="portrait" >
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+```
+
+#### MainActivity.java
+* ```setContentView(R.layout.activity_main);``` で、レイアウトファイルを指定（activity_main.xml）
+```
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_main);
+```
+
+#### activity_main.xml
+* ```android:text="@string/hello_world"``` で、表示する文字列を指定（strings.xmlのhello_worldという項目）
+```
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/hello_world" />
+```
+
+#### strings.xml
+```
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sample1</string>
+    <string name="hello_world">Hello Android!</string>
+    <string name="menu_setting">Settings</string>
+</resources>
+```
