@@ -9,7 +9,7 @@
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Setup-for-Android-Dev.)
 
 ##### Android Studioのショートカットキー
-* 作成中
+* [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Android-Studio-Shortcut-Key)
 
 ##### 画面レイアウトの基礎
 * 作成中
