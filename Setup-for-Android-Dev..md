@@ -50,7 +50,7 @@
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-04.png)
 * 利用規約に同意（I have read and agree with the above terms and conditionsにチェック）して、ダウンロード
-* ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、JDKをインストールする
+* ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、Android Studioをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
