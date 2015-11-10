@@ -52,6 +52,7 @@
 * 利用規約に同意（I have read and agree with the above terms and conditionsにチェック）して、ダウンロード
 * ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、Android Studioをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
+ * インストール先を指定する所で、パスに日本語（2バイト文字）が含まれるとトラブルの原因になるので注意
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
 * 途中で、上記のセキュリティ警告が表示された場合は、[アクセスを許可する]を選択
