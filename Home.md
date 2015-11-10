@@ -8,6 +8,9 @@
 ##### 環境構築
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Setup-for-Android-Dev.)
 
+##### ADBコマンド
+* [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/ADB-Command)
+
 ##### Android Studioのショートカットキー
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Android-Studio-Shortcut-Key)
 
