@@ -17,11 +17,20 @@
 
 #### Windowsの場合
 
-ほげ
+* マイコンピュータを右クリック
+* プロパティ
+* システム詳細設定
+* 詳細設定タブの「環境変数」ボタン
+* システム環境変数の「Path」を選択して「編集」
+* 末尾に以下のテキストを追記（＊既存の内容を消さないよう注意！）
+ * ;C:¥Users¥(ユーザ名)¥AppData¥Local¥Android¥sdk¥platform-tools
+* PCを再起動
 
 #### Macの場合
 
-ほげ
+* ホームディレクトリの .bashrc か .bash_profile に以下の内容を追記
+ * export PATH=$PATH:~/Library/Android/sdk/platform-tools
+* sourceコマンドで編集した内容を読みこませる
 
 ---
 
