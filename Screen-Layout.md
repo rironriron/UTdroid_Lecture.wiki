@@ -34,15 +34,15 @@ protected void onCreate(Bundle savedInstanceState) {
  * 上(左)から順にViewを詰めていく
  * 縦･横の向きを指定できる
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout01.png" width="200px">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout02.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout01.png" width="240px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout02.png" width="240px">
 
 * FrameLayout
  * 複数のViewを重ねて配置するレイアウト
  * 画面右下の丸いボタンはFrameLayoutで配置されている
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout01.png" width="200px">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout02.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout01.png" width="240px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout02.png" width="240px">
 
 * RelativeLayout
  * 各Viewの相対位置を指定するレイアウト
@@ -147,7 +147,8 @@ protected void onCreate(Bundle savedInstanceState) {
 * サイズ調整時に引き伸ばして良い領域とコンテンツを入れる領域を指定する
 * 拡張子は、(ファイル名).9.png
 
-（要編集：図）
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/9-patch-01.png" width="360px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/9-patch-02.png" width="240px">
 
 ### 作り方
 
@@ -157,6 +158,8 @@ protected void onCreate(Bundle savedInstanceState) {
 
 * 任意のペイントソフト
  * 上下左右に1pxずつ、不透明の黒色（#ff000000）でマーキングをすればOK
+ * 引き伸ばし領域は左と上
+ * コンテンツ領域は右と下
 
 
 # XML画像
