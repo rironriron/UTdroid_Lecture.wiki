@@ -1,15 +1,11 @@
 # ADBコマンド
 
----
-
 ## ADBコマンドとは
 
 * Android SDKに付属している、PCからUSBケーブル越しにAndroid端末を操作するためのツール
 * アプリのインストールやファイル転送、指定したアプリの起動、ログの取得、キー入力やタッチ入力などを行える
 * Android Studioで、端末にアプリを送り込んだり、ログを読んだりできるのは、実はADBコマンドのおかげ
 * ADBとはAndroid Debug Bridgeの略
-
----
 
 ## 下準備
 
@@ -31,8 +27,6 @@
 * ホームディレクトリの .bashrc か .bash_profile に以下の内容を追記
  * export PATH=$PATH:~/Library/Android/sdk/platform-tools
 * sourceコマンドで編集した内容を読みこませる
-
----
 
 ## 使い方
 
