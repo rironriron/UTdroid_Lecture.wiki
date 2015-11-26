@@ -42,7 +42,7 @@
 * [サンプルコード](https://github.com/rironriron/UTdroid_ChatApp)
 * [資料](https://github.com/rironriron/UTdroid_ChatApp/wiki)
 
-##### ファイルIO
+##### ファイルI/O
 * [サンプルコード](https://github.com/rironriron/UTdroid_FileIO)
 * [資料](https://github.com/rironriron/UTdroid_FileIO/wiki)
 
