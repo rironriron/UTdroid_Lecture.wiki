@@ -190,3 +190,7 @@ protected void onCreate(Bundle savedInstanceState) {
  * android:state_pressed（タップ)
  * android:state_checked(CheckBoxやRadioButton)
  * android:state_enabled(有効/無効)
+
+***
+
+[トップに戻る](https://github.com/rironriron/UTdroid_Lecture/wiki)
