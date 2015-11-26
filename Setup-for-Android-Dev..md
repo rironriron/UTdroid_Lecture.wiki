@@ -207,3 +207,7 @@ protected void onCreate(Bundle savedInstanceState) {
     <string name="menu_setting">Settings</string>
 </resources>
 ```
+
+***
+
+[トップに戻る](https://github.com/rironriron/UTdroid_Lecture/wiki)
