@@ -61,3 +61,34 @@
 ##### Googleマップと位置情報
 * [サンプルコード](https://github.com/rironriron/UTdroid_GoogleMaps)
 * [資料](https://github.com/rironriron/UTdroid_GoogleMaps/wiki)
+
+## 成果発表会（2016/1/14）
+#### ルール
+* 冬休みを利用してAndroidアプリを作ってみる
+* 各自が制作したアプリについて、スライドで発表する
+ * スライドは、アプリの機能紹介だけでなく、工夫した点や苦労した点を含める
+ * 複数人で制作した場合は、誰がどの部分を担当したかを、明示する
+* 参加者全員で投票を行い、優勝者には景品を進呈する
+* どうしても発表会に参加できない人は、発表会前日までにソースコードとスライドを提出すること
+ * メールの宛先は、android2015@akg.t.u-tokyo.ac.jp
+
+#### 景品
+* 1等賞：（考え中）
+* 2等賞：（考え中）
+
+#### ネタ
+* Twitterクライアント
+ * 機能がたくさんあるが、全てを実装する必要はない
+ * ヒント：twitter4j、ListView
+* Googleマップで宝探し
+ * 元ネタ：[2014年のGoogleのエイプリルフール](http://weekly.ascii.jp/elem/000/000/211/211228/)
+ * ヒント：Marker、onClickListener
+* Touch the Numbers（ゲーム）
+ * 元ネタ：[Google Play](https://play.google.com/store/apps/details?id=jp.tekunodo.ttn&hl=ja)
+ * ヒント：Timer、Animation、Button
+* テトリス
+* 全自動ナンプレ
+
+***
+
+[トップに戻る](https://github.com/rironriron/UTdroid_Lecture/wiki)
