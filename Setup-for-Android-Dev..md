@@ -4,14 +4,14 @@
 
 ## 推奨環境
 ### OS
-* Windows 8/7/Vista
-* Mac OS 10.9/10.8.5
-* Ubuntu 14.04
+* Windows 10/8/7
+* Mac OS 10.11/10.10/10.9/10.8
+* Ubuntu 12.04
  * この資料は初学者向けなので、Linuxを使うような上級ユーザのサポートはしません。
 
 ### ハードウェア
-* ハードディスクの空き容量：1.5GB以上
-* メモリ：4GB以上
+* ハードディスクの空き容量：2GB以上 (4GB以上を推奨)
+* メモリ(RAM)：2GB以上 （8GB以上を推奨)
 * 画面解像度：1280x800以上
 
 ### 備考
@@ -32,7 +32,7 @@
 [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)を開いて、JDKの[DOWNLOAD]ボタンをクリック。
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-02.png)
-* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2015年10月現在は8u65）
+* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2016年10月現在は8u101）
  * 32ビット版Windows → Windows x86
  * 64ビット版Windows → Windows x64
  * Mac OS → Mac OS X x64
@@ -43,7 +43,7 @@
 
 ## Android Studioのインストール
 * **ファイルサイズが大きいため「Androidゼミ」の講義ではUSBメモリで配布します**
-* [Android DevelopersのWebサイト](http://developer.android.com/sdk/)からダウンロード
+* [Android DevelopersのWebサイト](http://developer.android.com/studio/)からダウンロード
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-03.png)
 * OSは自動判定されるので、[DOWNLOAD ANDROID STUDIO]をクリックするだけでOK
@@ -53,10 +53,11 @@
 * ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、Android Studioをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
  * インストール先を指定する所で、パスに日本語（2バイト文字）が含まれるとトラブルの原因になるので注意
+ * Windows環境でユーザ名が日本語の場合は、「C:\Android」を推奨する
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
 * 途中で、上記のセキュリティ警告が表示された場合は、[アクセスを許可する]を選択
-* インストール完了まで20〜30分かかるので、[Android OSの紹介記事](./About-Android-OS)でも読みながら気長に待つ
+* インストール完了まで20〜30分かかる場合もあるので、[Android OSの紹介記事](./About-Android-OS)でも読みながら気長に待つ
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-06.png)
 この画面が表示されたら、セットアップは完了
@@ -110,12 +111,12 @@
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-08.png)
 * ターゲットとするデバイス種別、OSバージョンを指定する
  * スマホ・タブレット向けアプリなら「Phone and Tablet」
- * OSバージョンは「Android 4.0」以降でOK（2015年10月現在のシェア94%）
+ * OSバージョンは「API 15: Android 4.0.3」以降でOK（2016年10月現在のシェア97.4%）
  * 「Help me choose」のリンクから、OSバージョン毎のシェアを確認できる
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-09.png)
 * 画面構成の雛形を選択する
- * ひとまず「Blank Activity」を選択
+ * ひとまず「Empty Activity」を選択
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-10.png)
 * 画面を定義するプログラムを記述するファイルの名前を指定する
@@ -144,25 +145,28 @@
 ## サンプルプログラムのファイル構成
 ### 大まかなディレクトリ構造
 
-* manifest
-* 　　AndroidManifest.xml　　… **プロパティ情報**
-* java
-* 　　com.example.myapp
-* 　　　　MainActivity.java　　… **ロジックの定義**
-* res
-* 　　drawable
-* 　　　　(空)　　　　　　　…　**画像素材**
-* 　　layout
-* 　　　　activity_main.xml　　… **レイアウトの定義**
-* 　　menu
-* 　　　　menu_main.xml　　… **メニューの定義**
-* 　　mipmap
-* 　　　　ic_launcher.png　　… **アイコン画像**
-* 　　value
-* 　　　　colors.xml　　　… **色の定義**
-* 　　　　dimens.xml　　… **寸法の定義**
-* 　　　　strings.xml　　… **文字列の定義**
-* 　　　　styles.xml　　… **スタイルの定義**
+* app
+* 　　manifest
+* 　　　　AndroidManifest.xml　　… **プロパティ情報**
+* 　　java
+* 　　　　com.example.myapp
+* 　　　　　　MainActivity.java　　… **ロジックの定義**
+* 　　res
+* 　　　　drawable
+* 　　　　　　(空)　　　　　　　…　**画像素材**
+* 　　　　layout
+* 　　　　　　activity_main.xml　　… **レイアウトの定義**
+* 　　　　menu
+* 　　　　　　menu_main.xml　　… **メニューの定義**
+* 　　　　mipmap
+* 　　　　　　ic_launcher.png　　… **アイコン画像**
+* 　　　　values
+* 　　　　　　colors.xml　　　… **色の定義**
+* 　　　　　　dimens.xml　　… **寸法の定義**
+* 　　　　　　strings.xml　　… **文字列の定義**
+* 　　　　　　styles.xml　　… **スタイルの定義**
+* Gradle Scripts
+* 　　build.gradle (Module: app)　　… **パッケージ名やバージョン名の定義**
 
 ### ファイル間の参照関係（リンク）
 
