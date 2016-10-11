@@ -3,7 +3,7 @@
 ## 概要
 
 * Googleによって開発された、スマートフォン・タブレット向けのプラットフォーム
-* スマートフォン向けのOSとしては、世界シェア1位（2015年現在）
+* スマートフォン向けのOSとしては、世界シェア1位（2016年現在）
 * OS全体がオープンソースであり、誰でも自由にカスタマイズできる（Apache V2ライセンス）
 * アプリケーション・フレームワークおよびアプリはJava言語で記述され、Java VM上で動作する
 * アプリはGoogle PLAYを通して配布される
@@ -53,9 +53,9 @@
 |2.3|3.0/3.1/3.2|4.0|4.1/4.2/4.3|
 |Gingerbread|Honeycomb|Ice Cream Sandwich|Jelly Bean|
 |||||
-|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/marshmallow.jpg" width="120px">||
-|4.4|5.0/5.1|6.0||
-|KitKat|Lollipop|Marshmallow||
+|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/marshmallow.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/nougat.png" width="120px">|
+|4.4|5.0/5.1|6.0|7.0|
+|KitKat|Lollipop|Marshmallow|Nougat|
 
 ## アプリのデザイン
 * Android 5.0以降、Googleは[マテリアルデザイン](http://developer.android.com/design/)を推奨している
