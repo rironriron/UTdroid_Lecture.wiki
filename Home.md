@@ -59,7 +59,7 @@
 * [サンプルコード](https://github.com/rironriron/UTdroid_GoogleMaps)
 * [資料](https://github.com/rironriron/UTdroid_GoogleMaps/wiki)
 
-## 成果発表会（2016/1/14）
+## 成果発表会（2017/01/18）
 #### ルール
 * 冬休みを利用してAndroidアプリを1つ作っておくこと
  * 自前のオリジナルなソースコードを書くのがベスト
