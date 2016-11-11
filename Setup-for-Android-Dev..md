@@ -53,6 +53,7 @@
 * ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、Android Studioをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
  * インストール先を指定する所で、パスに日本語（2バイト文字）が含まれるとトラブルの原因になるので注意
+ * パスが長すぎるとトラブルの原因になるので注意(200文字を超えると危険）
  * Windows環境でユーザ名が日本語の場合は、「C:\Android」を推奨する
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
@@ -106,7 +107,7 @@
  * Application name：アプリ名
  * Company Domain：自分（が所属する組織）が保有するドメイン名。東京大学なら"u-tokyo.ac.jp"
  * Package name：アプリを一意に特定するための識別子。Google PLAY上では重複が許されないので、ドメインを逆順にして含めるのが慣例
- * Project location：ソースコードの保存場所。デフォルトのままで良い
+ * Project location：ソースコードの保存場所。デフォルトのままで良いが、パスに日本語（2バイト文字）が含まれたり、長すぎたりするとトラブルの原因になるので注意(200文字を超えると危険）
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-08.png)
 * ターゲットとするデバイス種別、OSバージョンを指定する
