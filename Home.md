@@ -18,6 +18,8 @@
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Screen-Layout)
 
 ## 実習
+* サンプルコードをダウンロードしてAndroid Studioにインポートする際は、ダウンロード先のパスの長さに注意
+ * プロジェクト内部を含めてパスが256文字を超えるとビルドエラーになる場合がある
 
 ##### 画面UI
 * [サンプルコード](https://github.com/rironriron/UTdroid_UI)
