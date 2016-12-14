@@ -91,6 +91,11 @@
  * 元ネタ：[Google Play](https://play.google.com/store/apps/details?id=jp.tekunodo.ttn&hl=ja)
  * ヒント：Timer、Animation、Button
 * 数独（ナンプレ）の解答作成アプリ
+ * 理詰めで解ける問題は簡単
+ * 仮定を置く必要があるものに対処できると非常に良い
+* 友達と現在地を共有するアプリ
+ * 元ネタ:[Google Mapsの新機能](http://juggly.cn/archives/211973.html)
+ * ヒント：Marker、Chatアプリのサンプルコード
 
 ***
 
