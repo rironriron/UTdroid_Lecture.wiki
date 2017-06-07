@@ -7,7 +7,7 @@
 * Windows 10/8/7
 * Mac OS 10.11/10.10/10.9/10.8
 * Ubuntu 12.04
- * この資料は初学者向けなので、Linuxを使うような上級ユーザのサポートはしません。
+    * この資料は初学者向けなので、Linuxを使うような上級ユーザのサポートはしません。
 
 ### ハードウェア
 * ハードディスクの空き容量：2GB以上 (4GB以上を推奨)
@@ -17,7 +17,7 @@
 ### 備考
 * 詳細は[System Requirements - Android Developers](http://developer.android.com/sdk/index.html#Requirements)を参照
 * 開発用PCはMacがオススメ
- * Windowsは**ドライバ周りが面倒**なので（特にWindows 8）
+    * Windowsは**ドライバ周りが面倒**なので（特にWindows 8）
 
 ---
 
@@ -25,17 +25,17 @@
 * **ファイルサイズが大きいため「Androidゼミ」の講義ではUSBメモリで配布します**
 * [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)からダウンロード
 * JDKとJREの違いに注意
- * JDKはJavaアプリを開発するためのもの
- * JREはJavaアプリを実行するためのもの
+    * JDKはJavaアプリを開発するためのもの
+    * JREはJavaアプリを実行するためのもの
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-01.png)
 [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)を開いて、JDKの[DOWNLOAD]ボタンをクリック。
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-02.png)
 * 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2016年10月現在は8u101）
- * 32ビット版Windows → Windows x86
- * 64ビット版Windows → Windows x64
- * Mac OS → Mac OS X x64
+    * 32ビット版Windows → Windows x86
+    * 64ビット版Windows → Windows x64
+    * Mac OS → Mac OS X x64
 * ダウンロードしたインストーラ（Windowsならjdk-????.exe、Macならjdk-????.dmg）を開いて、JDKをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
 
@@ -52,9 +52,9 @@
 * 利用規約に同意（I have read and agree with the above terms and conditionsにチェック）して、ダウンロード
 * ダウンロードしたインストーラ（Windowsならandroid-studio-????.exe、Macならandroid-studio-????.dmg）を開いて、Android Studioをインストールする
 * 設定項目はデフォルトの内容で良いので、ひたすら[次へ]ボタンをクリック
- * インストール先を指定する所で、パスに日本語（2バイト文字）が含まれるとトラブルの原因になるので注意
- * パスが長すぎるとトラブルの原因になるので注意(200文字を超えると危険）
- * Windows環境でユーザ名が日本語の場合は、「C:\Android」を推奨する
+    * インストール先を指定する所で、パスに日本語（2バイト文字）が含まれるとトラブルの原因になるので注意
+    * パスが長すぎるとトラブルの原因になるので注意(200文字を超えると危険）
+    * Windows環境でユーザ名が日本語の場合は、「C:\Android」を推奨する
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-05.png)
 * 途中で、上記のセキュリティ警告が表示された場合は、[アクセスを許可する]を選択
@@ -68,78 +68,78 @@
 ## Android端末の接続準備
 
 * USBデバッグ機能を有効にする
- * 設定アプリ →「開発者向けオプション」→「USBデバッグ」にチェック
-  * Android 4.1以降の端末で「開発者向けオプション」が見当たらない場合は、「端末情報」→「ビルド番号」を7連打する
+    * 設定アプリ →「開発者向けオプション」→「USBデバッグ」にチェック
+        * Android 4.1以降の端末で「開発者向けオプション」が見当たらない場合は、「端末情報」→「ビルド番号」を7連打する
 
 * Android側の受け入れ準備（Android 4.2以降のみ）
- * USB接続すると「USBデバッグを許可しますか?」というダイアログが表示されるので、[OK]ボタンをタップ
- * 「常に許可する」にチェックを付けることで、次回以降はスキップが可能
+    * USB接続すると「USBデバッグを許可しますか?」というダイアログが表示されるので、[OK]ボタンをタップ
+    * 「常に許可する」にチェックを付けることで、次回以降はスキップが可能
 
 * ドライバの自動インストールに失敗した場合（Windowsのみ）
- * セットアップ完了の画面で、「Configure」→「SDK Manager」を選択
- * 「SDK Tools」のタブを開いて、「Google USB Driver」にチェックを付けて[Apply]ボタンをクリック
- * インストールが完了したら、デバイスマネージャーを開く
- * Android端末の名前が表示されているのを探して右クリック
- * 「ドライバーソフトウェアの更新」
- * 「コンピュータを参照してドライバーソフトウェアを検索」
- * 以下のディレクトリを指定
- * C:¥Users¥(ユーザ名)¥AppData¥Local¥Android¥sdk¥extras¥google¥usb_driver
+    * セットアップ完了の画面で、「Configure」→「SDK Manager」を選択
+    * 「SDK Tools」のタブを開いて、「Google USB Driver」にチェックを付けて[Apply]ボタンをクリック
+    * インストールが完了したら、デバイスマネージャーを開く
+    * Android端末の名前が表示されているのを探して右クリック
+    * 「ドライバーソフトウェアの更新」
+    * 「コンピュータを参照してドライバーソフトウェアを検索」
+    * 以下のディレクトリを指定
+    * C:¥Users¥(ユーザ名)¥AppData¥Local¥Android¥sdk¥extras¥google¥usb_driver
 
- * それでもドライバが見つからない旨が表示される場合は、端末メーカーが提供するドライバをインストール
+    * それでもドライバが見つからない旨が表示される場合は、端末メーカーが提供するドライバをインストール
 
 ---
 
 ## サンプルプログラムを動かしてみよう
 
 * どんなプラットフォームでも、サンプルプログラムといえば「Hello World」
- * Android Studioの場合、プロジェクトを新規作成すると、画面に「Hello World」と表示するアプリが自動生成される
+    * Android Studioの場合、プロジェクトを新規作成すると、画面に「Hello World」と表示するアプリが自動生成される
 
 * ここで注目すべきポイントは以下の2点
- * プロジェクト内の各種ファイルが、どのような役割を持っているか
- * プロジェクト内の各種ファイルが、どのようにリンクしているか
+    * プロジェクト内の各種ファイルが、どのような役割を持っているか
+    * プロジェクト内の各種ファイルが、どのようにリンクしているか
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-06.png)
 * プロジェクトを新規作成するには、「Start a new Android Studio project」を選択
- * 他のプロジェクトを開いている場合には、上部メニュー →「File」→「New」→「New Project」
+    * 他のプロジェクトを開いている場合には、上部メニュー →「File」→「New」→「New Project」
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-07.png)
 * これから作成するアプリの情報を入力する
- * Application name：アプリ名
- * Company Domain：自分（が所属する組織）が保有するドメイン名。東京大学なら"u-tokyo.ac.jp"
- * Package name：アプリを一意に特定するための識別子。Google PLAY上では重複が許されないので、ドメインを逆順にして含めるのが慣例
- * Project location：ソースコードの保存場所。デフォルトのままで良いが、パスに日本語（2バイト文字）が含まれたり、長すぎたりするとトラブルの原因になるので注意(200文字を超えると危険）
+    * Application name：アプリ名
+    * Company Domain：自分（が所属する組織）が保有するドメイン名。東京大学なら"u-tokyo.ac.jp"
+    * Package name：アプリを一意に特定するための識別子。Google PLAY上では重複が許されないので、ドメインを逆順にして含めるのが慣例
+    * Project location：ソースコードの保存場所。デフォルトのままで良いが、パスに日本語（2バイト文字）が含まれたり、長すぎたりするとトラブルの原因になるので注意(200文字を超えると危険）
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-08.png)
 * ターゲットとするデバイス種別、OSバージョンを指定する
- * スマホ・タブレット向けアプリなら「Phone and Tablet」
- * OSバージョンは「API 15: Android 4.0.3」以降でOK（2016年10月現在のシェア97.4%）
- * 「Help me choose」のリンクから、OSバージョン毎のシェアを確認できる
+    * スマホ・タブレット向けアプリなら「Phone and Tablet」
+    * OSバージョンは「API 15: Android 4.0.3」以降でOK（2016年10月現在のシェア97.4%）
+    * 「Help me choose」のリンクから、OSバージョン毎のシェアを確認できる
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-09.png)
 * 画面構成の雛形を選択する
- * ひとまず「Empty Activity」を選択
+    * ひとまず「Empty Activity」を選択
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-10.png)
 * 画面を定義するプログラムを記述するファイルの名前を指定する
- * さしあたりは、デフォルトのままでOK
+    * さしあたりは、デフォルトのままでOK
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-11.png)
 * Android Studioのメイン画面が起動すると、Tipsが表示される
- * 次回以降、見たくないのであれば、「Show Tips on Startup」のチェックを外してから[Close]
+    * 次回以降、見たくないのであれば、「Show Tips on Startup」のチェックを外してから[Close]
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-12.png)
 * Android Studioのメイン画面
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-13.png)
 * しばらくすると、作成したプロジェクトが読み込まれる
- * 左にディレクトリ構造、中央にソースコード、下にデバッグツールが見える
+    * 左にディレクトリ構造、中央にソースコード、下にデバッグツールが見える
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-14.png)
 * アプリを実機に送り込んで実行するには、上部メニュー →「Run」→「Run 'app'」を選択
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-15.png)
 * このダイアログで、インストール先の端末を選択する
- * もし、USBケーブルで接続した端末が表示されない場合は、セットアップがうまく行っていない
+    * もし、USBケーブルで接続した端末が表示されない場合は、セットアップがうまく行っていない
 
 ---
 
