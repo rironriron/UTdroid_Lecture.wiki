@@ -60,9 +60,9 @@
 ## アプリのデザイン
 * Android 5.0以降、Googleは[マテリアルデザイン](http://developer.android.com/design/)を推奨している
 * デザイン上の特徴は、
- * 紙のようなカード状の要素
- * 影による要素同士の重なり表現
- * 画面内に浮かぶアクションボタン
+    * 紙のようなカード状の要素
+    * 影による要素同士の重なり表現
+    * 画面内に浮かぶアクションボタン
 * Android 5.0以降の端末では、UIに自動的にエフェクトが掛かる
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/material-01.png" width="200px">
