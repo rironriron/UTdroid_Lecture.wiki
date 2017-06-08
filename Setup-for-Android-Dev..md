@@ -32,7 +32,7 @@
 [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)を開いて、JDKの[DOWNLOAD]ボタンをクリック。
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-02.png)
-* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2016年10月現在は8u101）
+* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2017年6月現在は8u131）
     * 32ビット版Windows → Windows x86
     * 64ビット版Windows → Windows x64
     * Mac OS → Mac OS X x64
@@ -46,7 +46,7 @@
 * [Android DevelopersのWebサイト](http://developer.android.com/studio/)からダウンロード
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-03.png)
-* OSは自動判定されるので、[DOWNLOAD ANDROID STUDIO]をクリックするだけでOK
+* OSは自動判定されるので、[ANDROID STUDIOをダウンロード]をクリックするだけでOK
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-04.png)
 * 利用規約に同意（I have read and agree with the above terms and conditionsにチェック）して、ダウンロード
