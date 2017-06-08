@@ -21,6 +21,14 @@
 
 ---
 
+## Windowsの32bit版/64bit版の見分け方
+* デスクトップの「PC」を右クリックして「プロパティ」を選択し、以下の画面を開く
+* 「システムの種類」の欄に「64 ビット オペレーティング システム」とあれば64bit版、「32 ビット オペレーティング システム」とあれば32bit版である
+    * 後半部分の「x64 ベース プロセッサ」という表記は関係ない（CPUが64bit対応でもOSが32bit版である場合がある）
+![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-00.png)
+
+---
+
 ## JDK（Java Development Kit）のインストール
 * **ファイルサイズが大きいため「Androidゼミ」の講義ではUSBメモリで配布します**
 * [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)からダウンロード
