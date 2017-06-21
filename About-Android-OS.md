@@ -6,7 +6,7 @@
 * スマートフォン向けのOSとしては、世界シェア1位（2016年現在）
 * OS全体がオープンソースであり、誰でも自由にカスタマイズできる（Apache V2ライセンス）
 * アプリケーション・フレームワークおよびアプリはJava言語で記述され、Java VM上で動作する
-* アプリはGoogle PLAYを通して配布される
+* アプリはGoogle Playストアを通して配布される
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-goodies.png" width="480px">
 
