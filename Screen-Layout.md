@@ -34,15 +34,15 @@ protected void onCreate(Bundle savedInstanceState) {
     * 上(左)から順にViewを詰めていく
     * 縦･横の向きを指定できる
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout01.png" width="240px" align="top">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout02.png" width="200px" align="top">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout03.png" width="200px" align="top">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout01.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout02.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout03.png" width="200px">
 
 * FrameLayout
     * 複数のViewを重ねて配置するレイアウト
     * 画面右下の丸いボタンはFrameLayoutで配置されている
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout01.png" width="240px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout01.png" width="200px" align="top">
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/framelayout02.png" width="240px">
 
 * RelativeLayout
