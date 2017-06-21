@@ -36,6 +36,7 @@ protected void onCreate(Bundle savedInstanceState) {
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout01.png" width="240px">
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout02.png" width="240px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/linearlayout03.png" width="240px">
 
 * FrameLayout
     * 複数のViewを重ねて配置するレイアウト
