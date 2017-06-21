@@ -8,7 +8,7 @@
 * アプリケーション・フレームワークおよびアプリはJava言語で記述され、Java VM上で動作する
 * アプリはGoogle PLAYを通して配布される
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/goodies.png" width="480px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-goodies.png" width="480px">
 
 ## 主な機能
 * 携帯電話網への接続（GSM、UMTS、CDMA2000、EV-DO、WiMAX、LTE）
@@ -27,7 +27,7 @@
 * テレビ
 * カーナビ
 
-![マルチデバイス](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/multi-device.png)
+![マルチデバイス](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-multi-device.png)
 
 ## 歴史
 * 2003年10月　アンディー・ルービンがAndroid社を設立
@@ -45,15 +45,15 @@
 
 |||||
 |:-----------:|:-----------:|:-----------:|:-----------:|
-|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/cupcake.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/donut.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/eclair.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/froyo.jpg" width="120px">|
+|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-cupcake.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-donut.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-eclair.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-froyo.jpg" width="120px">|
 |1.5|1.6|2.0/2.1|2.2|
 |Cupcake|Donut|Eclair|Froyo|
 |||||
-|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/gingerbread.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/honeycomb.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/icecreamsandwich.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/jellybean.jpg" width="120px">|
+|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-gingerbread.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-honeycomb.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-icecreamsandwich.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-jellybean.jpg" width="120px">|
 |2.3|3.0/3.1/3.2|4.0|4.1/4.2/4.3|
 |Gingerbread|Honeycomb|Ice Cream Sandwich|Jelly Bean|
 |||||
-|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/marshmallow.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/nougat.png" width="120px">|
+|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-marshmallow.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-nougat.png" width="120px">|
 |4.4|5.0/5.1|6.0|7.0|
 |KitKat|Lollipop|Marshmallow|Nougat|
 
@@ -65,9 +65,9 @@
     * 画面内に浮かぶアクションボタン
 * Android 5.0以降の端末では、UIに自動的にエフェクトが掛かる
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/material-01.png" width="200px">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/material-02.png" width="200px">
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/material-03.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-material-01.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-material-02.png" width="200px">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-material-03.png" width="200px">
 
 ***
 
