@@ -56,14 +56,14 @@ protected void onCreate(Bundle savedInstanceState) {
     * match_parent（親要素に合わせる）、wrap_content（コンテンツの大きさに合わせる）、ピクセル数で指定、の3通り
     * ピクセルでの指定は、後述する"dp"単位で行う
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr01.png">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr01.png" width="256px">
 
 * layout_weight
     * 意味：親要素の余白を兄弟要素で分け合う際の配分比
     * 数値で指定する（デフォルト値は0）
     * layout_weightを指定する際は、layout_height（layout_width）を0dpにすることが多い
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr02.png">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr02.png" width="256px">
 
 * layout_margin
     * 意味：Viewの外側につく余白（隣り合うViewとの間の距離）
@@ -73,7 +73,7 @@ protected void onCreate(Bundle savedInstanceState) {
     * 意味：Viewの内側につく余白（Viewの境界とコンテンツの間の距離）
     * 上下左右で個別に値を指定することも可能（paddingLeft、paddingTop、paddingRight、paddingBottom）
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr03.png">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr03.png" width="256px">
 
 * gravity
     * 意味：Viewの中のコンテンツの配置
@@ -85,7 +85,7 @@ protected void onCreate(Bundle savedInstanceState) {
     * 定数で指定する（center、top、left、right、bottom、center_horizontal、center_verticalなど）
     * 複数指定も可能（例：top|right）
 
-<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr04.png">
+<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/screen-layout-attr04.png" width="256px">
 
 ### マルチ解像度への対応
 
