@@ -145,6 +145,8 @@ protected void onCreate(Bundle savedInstanceState) {
 
 * 画面解像度によらず、画像をキレイに表示するための仕組み
 * サイズ調整時に引き伸ばして良い領域とコンテンツを入れる領域を指定する
+    * 画像上端/左端の1ピクセル: 引き伸ばして良い領域
+    * 画像下端/右端の1ピクセル: コンテンツを入れる領域
 * 拡張子は、(ファイル名).9.png
 
 <img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/9-patch-01.png" width="360px">
