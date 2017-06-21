@@ -54,7 +54,7 @@
 |Gingerbread|Honeycomb|Ice Cream Sandwich|Jelly Bean|
 |||||
 |<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-marshmallow.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-nougat.png" width="120px">|
-|4.4|5.0/5.1|6.0|7.0|
+|4.4|5.0/5.1|6.0|7.0/7.1|
 |KitKat|Lollipop|Marshmallow|Nougat|
 
 ## アプリのデザイン
