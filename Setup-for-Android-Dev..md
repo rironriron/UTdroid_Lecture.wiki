@@ -40,7 +40,7 @@
 [OracleのWebサイト](http://www.oracle.com/technetwork/java/javase/downloads/)を開いて、JDKの[DOWNLOAD]ボタンをクリック。
 
 ![スクリーンショット](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-02.png)
-* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2017年6月現在は8u131）
+* 利用規約に同意（Accept License Agreementにチェック）して、最新バージョンをダウンロード（2017年8月現在は8u144）
     * 32ビット版Windows → Windows x86
     * 64ビット版Windows → Windows x64
     * Mac OS → Mac OS X x64
