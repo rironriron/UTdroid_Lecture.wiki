@@ -179,6 +179,8 @@
 
 ### ファイル間の参照関係（リンク）
 
+![参照関係](https://raw.github.com/wiki/rironriron/UTdroid_Lecture/setup-relation.png)
+
 #### AndroidManifest.xml
 * ```android:name=".MainActivity"``` で、エントリーポイントを指定（MainActivity.java）
 * ```android:label="@string/app_name"``` でアプリの表示名を指定（strings.xmlのapp_nameという項目）
