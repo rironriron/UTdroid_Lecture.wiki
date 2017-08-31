@@ -56,6 +56,10 @@
 |<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-kitkat.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-lollipop.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-marshmallow.jpg" width="120px">|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-nougat.png" width="120px">|
 |4.4|5.0/5.1|6.0|7.0/7.1|
 |KitKat|Lollipop|Marshmallow|Nougat|
+|||||
+|<img src="https://raw.github.com/wiki/rironriron/UTdroid_Lecture/about-sdk-oreo.png" width="120px">||||
+|8.0||||
+|Oreo||||
 
 ## アプリのデザイン
 * Android 5.0以降、Googleは[マテリアルデザイン](http://developer.android.com/design/)を推奨している
