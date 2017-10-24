@@ -2,17 +2,21 @@
 
 ### 画面の向き
 
-##### AndroidManifest.xmlで設定する方法
+##### アプリを作成する時点で画面の向きが決まっている場合
+* AndroidManifest.xml内でメタ情報として定義する
 * activityタグ内でscreenOrientationを指定
     * 縦：portrait
     * 横：landscape
 ```
 <activity
-    android:name=".MainActivity" android:label="@string/app_name" android:launchMode="singleInstance"
+    android:name=".MainActivity"
+    android:label="@string/app_name"
+    android:launchMode="singleInstance"
     android:screenOrientation="portrait" >
 ```
 
-##### コードで設定する方法
+##### 状況に応じて臨機応変に画面の向きを変えたい場合
+* Javaのソースコード内で、必要な時に命令する
 * onCreateメソッド内でsetRequestedOrientationを実行
     * 縦：ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
     * 横：ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
@@ -20,7 +24,8 @@
 ```
 @Override
 protected void onCreate(Bundle savedInstanceState) {
-    super.onCreate(savedInstanceState); setContentView(R.layout.activity_main);
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_main);
 
     setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
 }
@@ -47,7 +52,8 @@ protected void onCreate(Bundle savedInstanceState) {
 
 * RelativeLayout
     * 各Viewの相対位置を指定するレイアウト
-    * あまりオススメしない
+    * GUIでレイアウト作成する時は手軽に使いやすい
+    * CUIでレイアウト作成する時はメンテナンス性が低く使いにくい
 
 ### View（画面要素）の配置に関するプロパティ
 
@@ -95,7 +101,7 @@ protected void onCreate(Bundle savedInstanceState) {
 
 * dp：Density Independent Pixel
     * 画面の物理解像度に依存しない仮想的なピクセル
-    * ほとんどのスマホは画面幅が360dpになる（一部320dpの端末あり）
+    * ほとんどのスマホは画面幅が360dpになる（一部320dp,410dpの端末あり）
 
 * sp：Scale Independent Pixel
     * 文字サイズ指定用のピクセル
@@ -106,6 +112,7 @@ protected void onCreate(Bundle savedInstanceState) {
     * drawable-hdpi（480px幅の端末）
     * drawable-xhdpi（720px幅の端末）
     * drawablw-xxhdpi（1080px幅の端末）
+    * drawablw-xxxhdpi（1440px幅の端末）
 
 * ScrollViewの利用
     * レイアウトが画面からハミ出るほど縦長になっても、自動的にスクロールはしない
