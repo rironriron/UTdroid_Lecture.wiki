@@ -1,9 +1,21 @@
 # ロジックの基礎
 
-### Activityのライフサイクル
+### Javaの基礎的な記法
+
+##### メソッドと引数
+
+##### コメントの書き方
+
+##### エントリーポイント
+
+##### イベントドリブン
+
+
+### Activityとライフサイクル
 
 * Activityとは、ざっくり言うとアプリの1つの画面に対応するロジックが記載されたもの
 * 通常はActivityクラスを継承（extends）して用いる
+    * 継承とは、事前に定義されたテンプレートの内容を引き継ぎつつ、部分的に変更して使うこと
 
 ```
 public class MainActivity extends Activity {
@@ -36,10 +48,6 @@ public class MainActivity extends Activity {
 * onDestory
     * Activityがメモリ上で破棄される直前のタイミング
     * このイベントは受け取れない場合があるので注意
-
-
-
-
 
 ***
 
