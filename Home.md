@@ -7,6 +7,7 @@
 
 ##### 環境構築
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/Setup-for-Android-Dev.)
+* [Android Studio 3.0へのアップデート](https://github.com/rironriron/UTdroid_Lecture/wiki/Update)（2017年10月28日追記）
 
 ##### ADBコマンド
 * [資料](https://github.com/rironriron/UTdroid_Lecture/wiki/ADB-Command)
